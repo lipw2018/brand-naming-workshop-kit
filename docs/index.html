@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brand Naming Workshop Kit — Agenda, 25-Point Scorecard & Shortlist CLI</title>
+  <meta name="description" content="Open-source facilitator agenda, CSV scoring matrix, and zero-dependency Node.js phonetic & DNS TLD screener CLI for 60-minute and half-day brand naming workshops.">
+  <link rel="canonical" href="https://lipw2018.github.io/brand-naming-workshop-kit/">
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --border: #e6e0d6;
+      --text: #1c1917;
+      --muted: #57534e;
+      --accent: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main { max-width: 860px; margin: 0 auto; padding: 48px 20px 72px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 2.2rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.35rem; margin-top: 36px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-weight: 600;
+    }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    pre {
+      background: #1c1917;
+      color: #f5f5f4;
+      padding: 16px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="eyebrow">Open-Source Facilitator Kit · MIT License</span>
+    <h1>Brand Naming Workshop Kit</h1>
+    <p>
+      Run a structured <strong>60-minute sprint</strong> or <strong>3-hour half-day brand naming workshop</strong> without groupthink. Includes a facilitator agenda, an independent 25-point CSV scorecard, and a zero-dependency Node.js CLI to screen candidate names for Phone-Test clarity, cross-language phonetic hazards, and live DNS TLD status.
+    </p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://namelab.tools/en/brand-naming-workshop">Full Brand Naming Workshop Guide</a>
+      <a class="btn" href="https://github.com/lipw2018/brand-naming-workshop-kit">GitHub Repository</a>
+      <a class="btn" href="https://namelab.tools/en/naming-brief-template">Naming Brief Template</a>
+      <a class="btn" href="https://namelab.tools/en/company-name-generator">Company Name Studio</a>
+    </div>
+
+    <h2>3 Core Workshop Assets</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Facilitator Agenda</h3>
+        <p>Time-boxed 3-hour &amp; 60-minute agendas covering brief alignment, silent brainwriting across 4 archetypes, and territory clustering. Also available in <a href="https://namelab.tools/fr/brand-naming-workshop">French</a> and <a href="https://namelab.tools/de/brand-naming-workshop">German</a>.</p>
+      </div>
+      <div class="card">
+        <h3>2. 25-Point CSV Scorecard</h3>
+        <p>Independent 1–5 scoring rubric across Strategic Fit, Spoken Clarity, Distinctiveness, Cross-Language Safety, and Extensibility to prevent loudest-voice bias.</p>
+      </div>
+      <div class="card">
+        <h3>3. Shortlist Screener CLI</h3>
+        <p>Zero-dependency Node.js script (<code>bin/naming-check.mjs</code>) that flags syllable bloat, consonant clusters, and probes live DNS records across <code>.com</code>, <code>.ai</code>, <code>.io</code>, <code>.tools</code>, and <code>.co</code>.</p>
+      </div>
+    </div>
+
+    <h2>Run Shortlist Screening Locally</h2>
+    <pre><code>git clone https://github.com/lipw2018/brand-naming-workshop-kit.git
+cd brand-naming-workshop-kit
+node bin/naming-check.mjs lumina snapbite namelab</code></pre>
+
+    <h2>Multilingual Naming Guides</h2>
+    <ul>
+      <li><a href="https://namelab.tools/">NameLab — Multilingual Brand, Company &amp; Product Naming Studio</a></li>
+      <li><a href="https://namelab.tools/en/brand-name-process">Step-by-Step Brand Naming Process</a></li>
+      <li><a href="https://namelab.tools/fr/brand-naming-workshop">Atelier de Naming de Marque (FR)</a> · <a href="https://namelab.tools/de/brand-naming-workshop">Markennamen-Workshop Leitfaden (DE)</a></li>
+    </ul>
+  </main>
+</body>
+</html>
