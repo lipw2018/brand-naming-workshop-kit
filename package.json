@@ -1,0 +1,32 @@
+{
+  "name": "brand-naming-workshop-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & facilitator templates for running a 60-minute or half-day Brand Naming Workshop: phonetic stress-test, cross-language hazard check, live DNS TLD probe (.com/.ai/.io/.tools), and independent scoring matrix.",
+  "type": "module",
+  "bin": {
+    "naming-check": "./bin/naming-check.mjs"
+  },
+  "main": "./bin/naming-check.mjs",
+  "scripts": {
+    "test": "node ./bin/naming-check.mjs lumina kirocrew namelab"
+  },
+  "keywords": [
+    "brand-naming",
+    "naming-workshop",
+    "startup-naming",
+    "domain-checker",
+    "brand-strategy",
+    "facilitator-toolkit",
+    "cli"
+  ],
+  "homepage": "https://namelab.tools/en/brand-naming-workshop",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lipw2018/brand-naming-workshop-kit.git"
+  },
+  "author": "NameLab",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
